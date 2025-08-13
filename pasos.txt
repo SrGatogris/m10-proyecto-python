@@ -19,3 +19,8 @@
 7. SUBIR LA VERSIÓN LOCAL AL REPOSITORIO REMOTO (EN LA NUBE)
     git push origin main
 
+8. PASOS QUE SE REPITEN
+    git add .
+    git commit -m "mensaje"
+    git push origin main
+
